@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "tools.deepsearch/deepsearch",
+  "title": "DeepSearch",
+  "description": "Deep search people by name across public profiles. 10 free searches; API key unlocks full reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://deepsearch.tools/",
+  "repository": {
+    "url": "https://github.com/liyangxu/deepsearch-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://deepsearch.tools/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer token (Bearer dsk_live_...) from https://deepsearch.tools/mcp for paid full reports. Leave unset for 10 free guest searches.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
